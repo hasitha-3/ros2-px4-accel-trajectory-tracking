@@ -1,0 +1,10 @@
+{
+  "trajectory": "a",
+  "samples": 14999,
+  "rms_error_after_30s": 0.23648683984738347,
+  "peak_error": 2.9656097863529083,
+  "peak_thrust_sent": 22.88152607931435,
+  "saturated_samples": 0,
+  "wall_seconds": 1226.0243314520012,
+  "sim_seconds": 304.92000000001264
+}

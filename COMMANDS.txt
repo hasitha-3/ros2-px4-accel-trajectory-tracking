@@ -1,0 +1,31 @@
+BUILD:
+cd ~/uav_a2/ros2_uav_accel_tracking/ros2_ws
+source /opt/ros/lyrical/setup.bash
+colcon build --symlink-install
+source install/setup.bash
+
+Terminal A:
+cd ~/PX4-Autopilot
+export PX4_SIM_SPEED_FACTOR=0.5
+make px4_sitl gz_x500
+
+Terminal B:
+source ~/px4_ros_uxrce_dds_ws/install/setup.bash
+~/px4_ros_uxrce_dds_ws/install/microxrcedds_agent/bin/MicroXRCEAgent udp4 -p 8888
+
+Terminal C:
+cd ~
+./QGroundControl-x86_64.AppImage
+
+Terminal A:
+param set CBRK_SUPPLY_CHK 894281
+param set SIM_BAT_DRAIN 0       
+param set COM_DISARM_PRFLT 0    
+param set MPC_TILTMAX_AIR 60      
+param save
+
+Terminal D:
+ros2 launch uav_accel_tracking track.launch.py trajectory:=a wn:=1.0 ff_lead:=0.3 log_file:=$HOME/uav_a2/logs/a_final.csv
+ros2 run uav_accel_tracking plot_results $HOME/uav_a2/logs/a_final.csv $HOME/uav_a2/logs/a_final
+ros2 launch uav_accel_tracking track.launch.py trajectory:=b wn:=1.0 ff_lead:=0.3 log_file:=$HOME/uav_a2/logs/b_final.csv
+ros2 run uav_accel_tracking plot_results $HOME/uav_a2/logs/b_final.csv $HOME/uav_a2/logs/b_final

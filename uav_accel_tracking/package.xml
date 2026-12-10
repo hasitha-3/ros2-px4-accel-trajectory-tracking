@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>uav_accel_tracking</name>
+  <version>1.0.0</version>
+  <description>Acceleration-command trajectory tracking for a PX4 quadrotor (EC4.402 Assignment II, Q2)</description>
+  <maintainer email="student@iiit.ac.in">student</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>px4_msgs</depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-matplotlib</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

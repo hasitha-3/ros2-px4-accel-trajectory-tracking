@@ -1,0 +1,22 @@
+{
+  "samples": 14999,
+  "sim_duration_s": 299.9800000000127,
+  "sample_rate_sim_hz": 49.999999999992184,
+  "peak_error_m": 2.9656097863529083,
+  "rms_error_after_30s_m": 0.23648683984738356,
+  "max_error_after_30s_m": 0.3827062546410937,
+  "rms_axis_after_30s_m": [
+    0.16072984347744818,
+    0.16651515316140447,
+    0.04862763210717811
+  ],
+  "peak_T_sent_N": 22.88152607931435,
+  "peak_T_demanded_N": 22.88152607931435,
+  "samples_limited_by_40N": 0,
+  "peak_tilt_cmd_deg": 26.78513573809098,
+  "mean_vz_actual": -0.2143309313117579,
+  "mean_vz_reference": -0.2,
+  "estimated_accel_response_lag_s": 0.16,
+  "lag_correlation": 0.9998042244990333,
+  "measured_accel_source": "PX4 estimate"
+}

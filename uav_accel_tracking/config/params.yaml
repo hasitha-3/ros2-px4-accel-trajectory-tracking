@@ -1,0 +1,13 @@
+accel_tracker:
+  ros__parameters:
+    trajectory: "a"        # "a" or "b"
+    mass: 2.0              # kg (x500 SITL model is about 2 kg)
+    gravity: 9.81
+    thrust_max: 40.0       # N (assignment limit)
+    wn: 1.4                # rad/s, zeta = 1  ->  Kp = wn^2, Kd = 2 wn
+    zeta: 1.0
+    z_offset: -2.0         # m (NED), trajectory z origin = 2 m above ground
+    takeoff_height: 2.0    # m, acceleration-command climb before the trajectory
+    duration: 300.0        # s
+    rate_hz: 100.0
+    log_file: "/tmp/track_log.csv"

@@ -1,0 +1,14 @@
+{
+  "trajectory": "b",
+  "Kp": 1.0,
+  "Kd": 2.0,
+  "ff_lead": 0.3,
+  "thrust_max": 40.0,
+  "mass": 2.0,
+  "takeoff_height": 2.0,
+  "duration": 300.0,
+  "pos_topic": "/fmu/out/vehicle_local_position_v1",
+  "status_topic": "/fmu/out/vehicle_status_v4",
+  "att_topic": "/fmu/out/vehicle_attitude",
+  "started": "2026-11-02 15:24:38"
+}
